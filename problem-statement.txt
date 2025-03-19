@@ -1,0 +1,8 @@
+Producer Consumer LLD
+simulate the pub-sub (like Kafka, RabbitMQ) behaviour,
+that is if producer and consumer running on different threads,
+producer will produce some data and consumer will consume the data,
+
+key points:
+1. consumer should wait for producer to produce the data
+2. producer should wait for consumer to consume the data
